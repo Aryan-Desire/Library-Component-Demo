@@ -1,0 +1,40 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/spfx-build/package-solution.schema.json",
+  "solution": {
+    "name": "corporate-webpart-client-side-solution",
+    "id": "53774788-470f-4fbb-af7c-ca2e5040522a",
+    "version": "1.0.0.0",
+    "includeClientSideAssets": true,
+    "skipFeatureDeployment": true,
+    "isDomainIsolated": false,
+    "developer": {
+      "name": "",
+      "websiteUrl": "",
+      "privacyUrl": "",
+      "termsOfUseUrl": "",
+      "mpnId": "Undefined-1.23.0"
+    },
+    "metadata": {
+      "shortDescription": {
+        "default": "corporate-webpart description"
+      },
+      "longDescription": {
+        "default": "corporate-webpart description"
+      },
+      "screenshotPaths": [],
+      "videoUrl": "",
+      "categories": []
+    },
+    "features": [
+      {
+        "title": "corporate-webpart Feature",
+        "description": "The feature that activates elements of the corporate-webpart solution.",
+        "id": "f979de8a-00eb-4ed6-9673-545a683d08bc",
+        "version": "1.0.0.0"
+      }
+    ]
+  },
+  "paths": {
+    "zippedPackage": "solution/corporate-webpart.sppkg"
+  }
+}
