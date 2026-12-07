@@ -1,0 +1,9 @@
+{
+  "id": "b44d8d44-8eb3-475d-a908-8bd8d638d3dc",
+  "alias": "CorporateLibraryLibrary",
+  "componentType": "Library",
+
+  // The "*" signifies that the version should be taken from the package.json
+  "version": "*",
+  "manifestVersion": 2
+}
